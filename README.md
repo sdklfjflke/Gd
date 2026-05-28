@@ -1,0 +1,1 @@
+#Goal is not future but future is goal
